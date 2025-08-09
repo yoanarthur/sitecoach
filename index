@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Coach Perso Premium – Séance d’essai offerte | Nom du coach</title>
+  <meta name="description" content="Coaching sportif personnalisé à domicile, en plein air ou en visio. Bilan initial, programme sur-mesure, suivi motivation. Réservez votre séance d’essai.">
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#0E7C86" />
+
+  <!-- Open Graph / SEO de base -->
+  <meta property="og:title" content="Coach Perso Premium – Séance d’essai offerte" />
+  <meta property="og:description" content="Atteignez vos objectifs avec un coach diplômé. Domicile, plein air, visio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://votredomaine.com/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230E7C86'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-size='28' fill='white' font-family='sans-serif'%3E★%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#F7F5EF;          /* sable premium */
+      --ink:#0F172A;         /* ardoise */
+      --muted:#475569;
+      --brand:#0E7C86;       /* teal bien-être */
+      --accent:#FF6B6B;      /* corail CTA */
+      --surface:#FFFFFF;
+      --sauge:#DCEFE6;
+      --ring: color-mix(in oklab, var(--brand), white 40%);
+      --radius: 16px;
+      --maxw: 1120px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{
+      font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--ink);
+      background:var(--bg);
+      line-height:1.6;
+    }
+    h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif; line-height:1.2}
+    img{max-width:100%; height:auto; display:block}
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .lead{font-size:1.125rem; color:var(--muted)}
+    .container{max-width:var(--maxw); margin:0 auto; padding:0 1rem}
+
+    /* Header */
+    .site-header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(1.2) blur(8px);
+      background:color-mix(in oklab, var(--bg), white 35%);
+      border-bottom:1px solid color-mix(in oklab, var(--bg), var(--ink) 8%);
+    }
+    .navbar{display:flex; align-items:center; gap:1rem; padding:0.75rem 1rem}
+    .logo{display:flex; align-items:center; gap:.5rem; font-weight:700; color:var(--ink)}
+    .logo-mark{display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--brand); color:white}
+    nav.nav{margin-left:auto; display:flex; align-items:center; gap:.25rem}
+    nav.nav a{padding:.5rem .75rem; border-radius:999px}
+    nav.nav a[aria-current="page"]{background:var(--surface); border:1px solid color-mix(in oklab, var(--ink), white 80%)}
+    .btn{background:var(--accent); color:#fff; padding:.65rem .9rem; border-radius:999px; display:inline-block; box-shadow:0 6px 20px color-mix(in oklab, var(--accent), transparent 75%); border:1px solid color-mix(in oklab, var(--accent), black 10%); white-space:nowrap}
+    .btn:hover{filter:brightness(0.95); text-decoration:none}
+    .btn--ghost{background:transparent; color:var(--ink); border:1px solid color-mix(in oklab, var(--ink), white 70%)}
+    .btn--xl{font-size:1.05rem; padding:1rem 1.25rem}
+    .nav-toggle{display:none; background:none; border:0; margin-left:auto}
+    .nav-toggle span{display:block; width:22px; height:2px; background:var(--ink); margin:4px 0; border-radius:2px}
+
+    /* Sections */
+    section{scroll-margin-top:80px}
+
+    .hero{position:relative;}
+    .hero__bg{position:absolute; inset:0; background:linear-gradient(135deg, var(--sauge), color-mix(in oklab, var(--bg), white 20%)); z-index:-1}
+    .hero .container{display:grid; grid-template-columns:1.1fr .9fr; gap:2rem; align-items:center; padding:4rem 1rem}
+    .hero__content{max-width:640px}
+    .hero h1{font-size:clamp(2rem, 3.5vw, 3rem); margin:.25rem 0 0.5rem}
+    .grad{background:linear-gradient(90deg, var(--brand), var(--accent)); -webkit-background-clip:text; background-clip:text; color:transparent}
+    .hero__cta{display:flex; gap:.75rem; margin:1rem 0 1.5rem; flex-wrap:wrap}
+    .badges{display:flex; gap:.5rem; padding:0; margin:0; list-style:none; flex-wrap:wrap}
+    .badges li{background:var(--surface); border:1px solid color-mix(in oklab, var(--ink), white 75%); padding:.4rem .65rem; border-radius:999px; color:var(--muted)}
+    .hero__media{border-radius:var(--radius); overflow:hidden; box-shadow:0 20px 60px color-mix(in oklab, var(--ink), transparent 90%)}
+
+    .section{padding:3rem 0}
+    .section-header{text-align:center; max-width:720px; margin:0 auto 1rem}
+    .eyebrow{letter-spacing:.08em; text-transform:uppercase; font-size:.75rem; color:var(--muted)}
+
+    .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    .card{background:var(--surface); border:1px solid color-mix(in oklab, var(--ink), white 80%); border-radius:var(--radius); padding:1.25rem; box-shadow:0 10px 30px color-mix(in oklab, var(--ink), transparent 93%)}
+    .card h3{margin-top:0}
+
+    .metrics{display:grid; grid-template-columns:repeat(3,1fr); text-align:center; gap:1rem}
+    .metric{background:var(--surface); border-radius:var(--radius); padding:1.25rem; border:1px solid color-mix(in oklab, var(--ink), white 80%)}
+    .metric__num{font:700 clamp(1.6rem,3.2vw,2.2rem)/1 Sora,Inter,sans-serif; display:block}
+    .metric__label{color:var(--muted)}
+
+    .steps__list{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    .steps__list li{background:var(--surface); border-radius:var(--radius); padding:1rem; border:1px solid color-mix(in oklab, var(--ink), white 80%)}
+
+    .quotes{display:grid; grid-template-columns:repeat(2,1fr); gap:1rem}
+    .quotes blockquote{background:var(--surface); border-left:4px solid var(--brand); margin:0; padding:1rem; border-radius:0 var(--radius) var(--radius) 0}
+
+    .pricing{display:grid; grid-template-columns:repeat(3,1fr); gap:1rem}
+    .price-card{background:var(--surface); border:1px solid color-mix(in oklab, var(--ink), white 80%); border-radius:var(--radius); padding:1.25rem; position:relative}
+    .price-card .badge{position:absolute; top:.75rem; right:.75rem; background:var(--brand); color:#fff; padding:.25rem .5rem; border-radius:8px; font-size:.75rem}
+    .price{display:flex; align-items:baseline; gap:.35rem; margin:.5rem 0 1rem}
+    .price__value{font:700 2rem/1 Sora,Inter,sans-serif}
+    .price__unit{color:var(--muted)}
+
+    .contact-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:1rem}
+    .form{background:var(--surface); border:1px solid color-mix(in oklab, var(--ink), white 80%); border-radius:var(--radius); padding:1rem}
+    .form__row{display:grid; grid-template-columns:repeat(2,1fr); gap:.75rem}
+    label{display:grid; gap:.35rem; font-weight:500}
+    input,select,textarea{
+      border:1px solid color-mix(in oklab, var(--ink), white 75%);
+      border-radius:10px; padding:.7rem .85rem; background:#fff; color:var(--ink);
+      outline-color:var(--ring);
+    }
+    input:focus,select:focus,textarea:focus{outline:3px solid color-mix(in oklab, var(--ring), transparent 65%)}
+    .checkbox{display:flex; align-items:center; gap:.5rem}
+    .micro{font-size:.9rem; color:var(--muted)}
+
+    .cta{padding:2.5rem 1rem; text-align:center; background:linear-gradient(135deg, var(--brand), var(--accent)); color:#fff; border-radius:var(--radius)}
+    .cta .btn--xl{background:#fff; color:var(--ink)}
+
+    .site-footer{padding:1.5rem 1rem; border-top:1px solid color-mix(in oklab, var(--ink), white 85%); margin-top:3rem}
+    .footer__grid{display:grid; grid-template-columns:1fr auto auto; gap:1rem; align-items:center}
+    .legal{color:var(--muted); text-align:center; margin:.5rem 0 0}
+
+    .logos__row{display:grid; grid-template-columns:repeat(4,1fr); gap:1rem; align-items:center; opacity:.85}
+
+    @media (max-width: 980px){
+      .hero .container{grid-template-columns:1fr; padding:2.5rem 1rem}
+      .cards,.metrics,.quotes,.steps__list,.pricing{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      .form__row{grid-template-columns:1fr}
+      .footer__grid{grid-template-columns:1fr; text-align:center}
+      nav.nav{display:none}
+      nav.nav[aria-expanded="true"]{display:flex; flex-direction:column; gap:.5rem; position:absolute; right:1rem; top:56px; background:var(--surface); border:1px solid color-mix(in oklab, var(--ink), white 80%); padding:.75rem; border-radius:12px}
+      .nav-toggle{display:inline-block}
+    }
+
+    /* Utilitaires */
+    .hidden{display:none !important}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Nom du Coach",
+    "image":"https://images.unsplash.com/photo-1558611848-73f7eb4001a1?q=80&w=1200&auto=format&fit=crop",
+    "url":"https://votredomaine.com/",
+    "telephone":"+33 6 12 34 56 78",
+    "address":{"@type":"PostalAddress","addressLocality":"Paris","addressCountry":"FR"},
+    "areaServed":"Paris et alentours",
+    "priceRange":"€€",
+    "sameAs":["https://instagram.com/votrecompte","https://www.linkedin.com/in/vous"]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar container">
+      <a class="logo" href="#accueil" aria-label="Accueil Nom du coach">
+        <span class="logo-mark">⭑</span><span>Coach&nbsp;Perso</span>
+      </a>
+      <nav class="nav" aria-expanded="false">
+        <a href="#accueil" data-link>Accueil</a>
+        <a href="#services" data-link>Services & tarifs</a>
+        <a href="#contact" data-link class="btn btn--ghost">Contact</a>
+        <a href="#contact" class="btn">Séance d’essai</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Accueil -->
+    <section id="accueil" role="region" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero__bg"></div>
+        <div class="container">
+          <div class="hero__content">
+            <h1 id="home-title">Le coaching <span class="grad">qui s’adapte à vous</span></h1>
+            <p class="lead">Programme 100% personnalisé. À domicile, en plein air ou en visio. Bilan initial, objectifs clairs, résultats mesurables.</p>
+            <div class="hero__cta">
+              <a href="#contact" class="btn btn--xl">Réserver ma séance d’essai</a>
+              <a href="#services" class="btn btn--xl btn--ghost">Voir les tarifs</a>
+            </div>
+            <ul class="badges">
+              <li>★★★★★ 4.9/5</li>
+              <li>Diplômé(e) & assuré(e)</li>
+              <li>Réponse sous 24h</li>
+            </ul>
+          </div>
+          <figure class="hero__media">
+            <img src="https://images.unsplash.com/photo-1571019613914-85f342c55f38?q=80&w=1200&auto=format&fit=crop" alt="Séance de coaching en extérieur" width="640" height="800" loading="lazy">
+          </figure>
+        </div>
+      </div>
+
+      <div class="section container">
+        <section class="logos">
+          <p class="eyebrow">Ils/elles nous font confiance</p>
+          <div class="logos__row">
+            <img src="https://dummyimage.com/160x60/000/fff&text=Client+1" alt="Client 1" loading="lazy">
+            <img src="https://dummyimage.com/160x60/000/fff&text=Client+2" alt="Client 2" loading="lazy">
+            <img src="https://dummyimage.com/160x60/000/fff&text=Client+3" alt="Client 3" loading="lazy">
+            <img src="https://dummyimage.com/160x60/000/fff&text=Client+4" alt="Client 4" loading="lazy">
+          </div>
+        </section>
+      </div>
+
+      <div class="section container">
+        <header class="section-header">
+          <h2>3 façons de s’entraîner</h2>
+          <p>Choisissez le format qui correspond à votre rythme et vos objectifs.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <h3>Domicile</h3>
+            <p>Confort, matériel fourni, progression suivie.</p>
+            <ul>
+              <li>Évaluation initiale & plan</li>
+              <li>Correction des postures</li>
+              <li>Suivi WhatsApp</li>
+            </ul>
+            <a class="btn" href="#services">Voir packs</a>
+          </article>
+          <article class="card">
+            <h3>Plein air</h3>
+            <p>Énergie, variété, cardio & renfo.</p>
+            <ul>
+              <li>Parcs proches de chez vous</li>
+              <li>Matériel mobile</li>
+              <li>Objectifs course/endurance</li>
+            </ul>
+            <a class="btn" href="#services">Voir packs</a>
+          </article>
+          <article class="card">
+            <h3>Visio</h3>
+            <p>Flexibilité totale, où que vous soyez.</p>
+            <ul>
+              <li>Sessions live</li>
+              <li>Replay & plan PDF</li>
+              <li>Idéal agendas chargés</li>
+            </ul>
+            <a class="btn" href="#services">Voir packs</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="section container">
+        <section class="metrics">
+          <div class="metric"><span class="metric__num">+7</span><span class="metric__label">années d’expérience</span></div>
+          <div class="metric"><span class="metric__num">4.9/5</span><span class="metric__label">avis clients</span></div>
+          <div class="metric"><span class="metric__num">800+</span><span class="metric__label">séances/an</span></div>
+        </section>
+      </div>
+
+      <div class="section container">
+        <header class="section-header">
+          <h2>Une méthode simple & efficace</h2>
+        </header>
+        <ol class="steps__list">
+          <li><strong>Bilan</strong> : objectifs, contraintes, tests.</li>
+          <li><strong>Plan</strong> : programme personnalisé (4–12 semaines).</li>
+          <li><strong>Suivi</strong> : ajustements & motivation continue.</li>
+        </ol>
+      </div>
+
+      <div class="section container">
+        <header class="section-header">
+          <h2>Ce qu’en disent les clients</h2>
+        </header>
+        <div class="quotes">
+          <blockquote>
+            “Résultats visibles en 2 mois, super pédagogie.”
+            <cite> — Camille, Paris</cite>
+          </blockquote>
+          <blockquote>
+            “Je n’aimais pas le sport, aujourd’hui c’est ancré.”
+            <cite> — Marc, Boulogne</cite>
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="section container">
+        <div class="cta">
+          <h2>On commence quand ?</h2>
+          <p>Réponse sous 24h. Domicile, plein air ou visio.</p>
+          <a href="#contact" class="btn btn--xl">Réserver ma séance d’essai</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="hidden" role="region" aria-labelledby="services-title">
+      <div class="container section">
+        <header class="section-header">
+          <h1 id="services-title">Services & <span class="grad">Tarifs</span></h1>
+          <p class="lead">Choisissez le format qui vous convient. Transparence totale, sans frais cachés.</p>
+        </header>
+
+        <div class="pricing">
+          <article class="price-card">
+            <h3>Solo – Domicile</h3>
+            <p>Idéal pour progresser chez vous.</p>
+            <div class="price">
+              <span class="price__value">70€</span><span class="price__unit">/séance</span>
+            </div>
+            <ul>
+              <li>Bilan initial offert</li>
+              <li>Matériel fourni</li>
+              <li>Programme PDF & suivi</li>
+            </ul>
+            <a class="btn" href="#contact">Réserver ma séance d’essai</a>
+          </article>
+
+          <article class="price-card price-card--accent">
+            <div class="badge">Le plus choisi</div>
+            <h3>Duo – Domicile</h3>
+            <p>Motivation à deux, coûts partagés.</p>
+            <div class="price">
+              <span class="price__value">+5€</span><span class="price__unit">/pers.</span>
+            </div>
+            <ul>
+              <li>Plan adapté à chacun</li>
+              <li>Suivi WhatsApp duo</li>
+              <li>Report 24h possible</li>
+            </ul>
+            <a class="btn" href="#contact">Réserver</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Visio</h3>
+            <p>Flexibilité totale, où que vous soyez.</p>
+            <div class="price">
+              <span class="price__value">55€</span><span class="price__unit">/séance</span>
+            </div>
+            <ul>
+              <li>Live Zoom/Meet</li>
+              <li>Replay & plan</li>
+              <li>Idéal agendas chargés</li>
+            </ul>
+            <a class="btn" href="#contact">Démarrer</a>
+          </article>
+        </div>
+
+        <div class="section">
+          <header class="section-header">
+            <h2>Ce qui est inclus</h2>
+          </header>
+          <ul>
+            <li>Évaluation & tests de base</li>
+            <li>Plan 4–12 semaines, ajusté chaque semaine</li>
+            <li>Conseils nutrition de base</li>
+            <li>Suivi WhatsApp & rappels</li>
+          </ul>
+        </div>
+
+        <div class="section">
+          <header class="section-header"><h2>FAQ</h2></header>
+          <details>
+            <summary>Puis-je alterner domicile et extérieur ?</summary>
+            <p>Oui, selon disponibilité. Le tarif s’ajuste au format retenu.</p>
+          </details>
+          <details>
+            <summary>Acceptez-vous le coaching SAP ?</summary>
+            <p>Si vous êtes agréé(e) SAP, précisez‑le ici. Sinon, retirez la mention.</p>
+          </details>
+          <details>
+            <summary>Paiement en plusieurs fois ?</summary>
+            <p>Possible selon pack. Carte, virement, ou lien de paiement.</p>
+          </details>
+        </div>
+
+        <div class="section">
+          <div class="cta">
+            <h2>Prêt(e) à passer à l’action ?</h2>
+            <p>Séance d’essai pour valider le format et poser vos objectifs.</p>
+            <a href="#contact" class="btn btn--xl">Réserver ma séance d’essai</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="hidden" role="region" aria-labelledby="contact-title">
+      <div class="container section">
+        <header class="section-header">
+          <h1 id="contact-title">Contact & <span class="grad">Réservation</span></h1>
+          <p class="lead">Répondez à 4 questions et je vous rappelle pour fixer votre séance.</p>
+        </header>
+
+        <div class="contact-grid">
+          <form class="form" action="https://formspree.io/f/EXEMPLE" method="POST">
+            <div class="form__row">
+              <label>Prénom
+                <input type="text" name="prenom" required autocomplete="given-name">
+              </label>
+              <label>Téléphone
+                <input type="tel" name="telephone" required autocomplete="tel">
+              </label>
+            </div>
+            <div class="form__row">
+              <label>Email
+                <input type="email" name="email" required autocomplete="email">
+              </label>
+              <label>Format souhaité
+                <select name="format" required>
+                  <option value="">Choisir…</option>
+                  <option>Domicile</option>
+                  <option>Plein air</option>
+                  <option>Visio</option>
+                </select>
+              </label>
+            </div>
+            <label>Objectif principal
+              <textarea name="objectif" rows="4" placeholder="Perte de poids, reprise, performance, bien-être…" required></textarea>
+            </label>
+            <label class="checkbox">
+              <input type="checkbox" name="rgpd" required>
+              J’accepte que mes données soient utilisées pour me recontacter.
+            </label>
+            <button class="btn btn--xl" type="submit">Être rappelé(e) sous 24h</button>
+            <p class="micro">Ou écrivez-moi sur <a href="https://wa.me/33612345678">WhatsApp</a> • ou appelez <a href="tel:+33612345678">06 12 34 56 78</a></p>
+          </form>
+
+          <aside>
+            <div class="card">
+              <h3>Horaires</h3>
+              <p>Lun–Sam : 6h–22h</p>
+            </div>
+            <div class="card">
+              <h3>Zones</h3>
+              <p>Paris & proche banlieue. Visio : partout.</p>
+            </div>
+            <div class="card">
+              <h3>Infos</h3>
+              <p>Coach diplômé(e) • Assuré(e) • Matériel fourni.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <strong>Nom du Coach</strong><br>
+        Paris & alentours • <a href="tel:+33612345678">+33 6 12 34 56 78</a>
+      </div>
+      <nav aria-label="Pied de page">
+        <a href="#accueil" data-link>Accueil</a>
+        <a href="#services" data-link>Services & tarifs</a>
+        <a href="#contact" data-link>Contact</a>
+      </nav>
+      <div>
+        <a class="btn btn--ghost" href="https://wa.me/33612345678">WhatsApp</a>
+        <a class="btn" href="tel:+33612345678">Appeler</a>
+      </div>
+    </div>
+    <p class="legal">© <span id="year"></span> Nom du Coach – Tous droits réservés.</p>
+  </footer>
+
+  <script>
+    // Mini router par hash (#accueil, #services, #contact)
+    const routes = ["accueil","services","contact"];
+    const sections = Object.fromEntries(routes.map(id=>[id, document.getElementById(id)]));
+    const navLinks = document.querySelectorAll('a[data-link]');
+    const titleBase = 'Coach Perso Premium';
+
+    function setActive(route){
+      routes.forEach(id => sections[id].classList.toggle('hidden', id!==route));
+      navLinks.forEach(a=>{
+        const to = a.getAttribute('href').replace('#','');
+        a.setAttribute('aria-current', to===route ? 'page' : 'false');
+      });
+      const pageTitle = route==='accueil'? 'Accueil' : route.charAt(0).toUpperCase()+route.slice(1);
+      document.title = `${pageTitle} — ${titleBase}`;
+    }
+
+    function initRoute(){
+      const hash = location.hash.replace('#','');
+      const route = routes.includes(hash) ? hash : 'accueil';
+      setActive(route);
+    }
+
+    window.addEventListener('hashchange', initRoute);
+    initRoute();
+
+    // Nav burger
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('nav.nav');
+    if (toggle && nav){
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true' || false;
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        nav.setAttribute('aria-expanded', String(!expanded));
+      });
+    }
+
+    // Année footer
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
